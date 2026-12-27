@@ -1,0 +1,9 @@
+{
+  "display_name": "Top Priority Prompt",
+  "loading_order": 9999,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "You",
+  "version": "1.2.1"
+}
